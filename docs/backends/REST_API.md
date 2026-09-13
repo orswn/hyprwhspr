@@ -14,6 +14,22 @@ Connect to a supported transcription API or a compatible self-hosted endpoint ov
 
 Run Transcribe 2.0 or Nano on your own GPU server with vLLM, then choose **Cohere Transcribe on vLLM** in `hyprwhspr setup`. Setup asks for the server URL, model name, optional key and language. See [Run it on another machine](COHERE_TRANSCRIBE.md#run-it-on-another-machine).
 
+## Google Gemini
+
+Batch speech-to-text with smart formatting via Google's `gemini-3.5-transcribe` model.
+Bring an API key from [Google AI Studio](https://aistudio.google.com/).
+
+```jsonc
+{
+    "transcription_backend": "rest-api",
+    "rest_api_provider": "google",
+    "rest_endpoint_url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-transcribe:generateContent",
+    "rest_body": {
+        "model": "gemini-3.5-transcribe"
+    }
+}
+```
+
 ## OpenAI
 
 Bring an API key from OpenAI, and choose from:
